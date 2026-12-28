@@ -214,13 +214,13 @@
 
   <div class="tabs">
     <button class="tab-btn active" onclick="filterMode('overall', this)">Overall</button>
-    <button class="tab-btn" onclick="filterMode('uhc', this)">UHC</button>
-    <button class="tab-btn" onclick="filterMode('ctf', this)">CTF</button>
-    <button class="tab-btn" onclick="filterMode('bridge', this)">Bridge</button>
-    <button class="tab-btn" onclick="filterMode('skywars', this)">SkyWars</button>
-    <button class="tab-btn" onclick="filterMode('PvP', this)">PvP</button>
-    <button class="tab-btn" onclick="filterMode('Bedwars', this)">Bedwars</button>
-    <button class="tab-btn" onclick="filterMode('Eggwars', this)">Eggwars</button>
+    <button class="tab-btn" onclick="filterMode('uhc', this)">uhc</button>
+    <button class="tab-btn" onclick="filterMode('ctf', this)">ctf</button>
+    <button class="tab-btn" onclick="filterMode('bridge', this)">bridge</button>
+    <button class="tab-btn" onclick="filterMode('skywars', this)">skyWars</button>
+    <button class="tab-btn" onclick="filterMode('pvp', this)">pvp</button>
+    <button class="tab-btn" onclick="filterMode('bedwars', this)">bedwars</button>
+    <button class="tab-btn" onclick="filterMode('eggwars', this)">eggwars</button>
   </div>
 
   <div class="search-box">
@@ -236,11 +236,11 @@
           <th>Points</th>
           <th>uhc</th>
           <th>ctf</th>
-          <th>Bridge</th>
-          <th>Skywars</th>
-          <th>PvP</th>
-          <th>Bedwars</th>
-          <th>Eggwars</th>
+          <th>bridge</th>
+          <th>skywars</th>
+          <th>pvp</th>
+          <th>bedwars</th>
+          <th>eggwars</th>
         </tr>
       </thead>
       <tbody id="tierTableBody"></tbody>
@@ -322,10 +322,10 @@
           <td>${formatBadge(p.uhc)}</td>
           <td>${formatBadge(p.ctf)}</td>
           <td>${formatBadge(p.bridge)}</td>
-          <td>${formatBadge(p.Skywars)}</td>
-          <td>${formatBadge(p.Eggwars)}</td>
-          <td>${formatBadge(p.Bedwars)}</td>
-          <td>${formatBadge(p.PvP)}</td>
+          <td>${formatBadge(p.skywars)}</td>
+          <td>${formatBadge(p.eggwars)}</td>
+          <td>${formatBadge(p.bedwars)}</td>
+          <td>${formatBadge(p.pvp)}</td>
         </tr>
       `;
     });
